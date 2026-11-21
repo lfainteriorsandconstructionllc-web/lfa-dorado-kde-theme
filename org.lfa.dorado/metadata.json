@@ -1,0 +1,23 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "LFA Interiors and Construction LLC"
+            }
+        ],
+        "Description": "Pizarra y dorado suave, dock translúcido, carpetas e indicadores de estado con color / Slate and soft gold desktop",
+        "Id": "org.lfa.dorado",
+        "License": "GPL-3.0-or-later",
+        "Name": "LFA Dorado",
+        "Version": "1.3"
+    },
+    "X-KPackage-Dependencies": [
+        "kns://plasma-themes.knsrc/api.kde-look.org/2380907",
+        "kns://colorschemes.knsrc/api.kde-look.org/2380908",
+        "kns://window-decorations.knsrc/api.kde-look.org/2380910",
+        "kns://icons.knsrc/api.kde-look.org/2380912",
+        "kns://wallpaper.knsrc/api.kde-look.org/2380915"
+    ],
+    "X-Plasma-APIVersion": "2"
+}

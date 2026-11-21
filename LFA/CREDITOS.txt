@@ -1,0 +1,7 @@
+LFA Dorado 1.2 — LFA Interiors and Construction LLC
+Carpetas: arte KDE Dolphin/Breeze, adaptado a dorado suave, LGPL-3.0 y avisos originales.
+Disco y papeleras: Dreamer, Andre Felipe J Souza (2011), GPL-2.0-only; adaptación de color por LFA.
+Indicadores de estado: KDE Breeze; autores, licencias y excepción KDE e.V. en LICENSES/Breeze-COPYRIGHT.txt.
+Logo LFA: © LFA Interiors and Construction LLC. Se permite usarlo como parte de este tema.
+Los iconos heredados de bloom/Breeze no se redistribuyen en este paquete.
+Cada componente conserva su licencia; los SVG editables están incluidos.

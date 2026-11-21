@@ -1,0 +1,4 @@
+LFA Dorado 1.2: basado en deepin Classic plasma / DeepinC-Plasma de zayronxio, AGPLv3.
+https://store.kde.org/p/1990227
+Adaptaciones LFA: pizarra y dorado, dock translúcido e indicadores de estado con colores.
+Los SVG editables están incluidos.

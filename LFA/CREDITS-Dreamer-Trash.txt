@@ -1,0 +1,3 @@
+Papelera vacía y llena: arte Dreamer original de Dreamlinux 5, Andre Felipe J Souza, 2011, GPL-2.0-only.
+Fuente: Dreamlinux-KDE-Recovery/packages/icons/Dreamer-KDE.
+Solo se sustituyen user-trash y user-trash-full en el tema LFA; los demás iconos y sus licencias no cambian.

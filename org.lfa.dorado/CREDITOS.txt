@@ -1,0 +1,5 @@
+Tema global de LFA Interiors and Construction LLC (GPL-3.0-or-later).
+Instala también, desde la KDE Store: el tema de Plasma, los colores, los bordes de ventana, los íconos y los fondos "LFA Dorado".
+Opcional: "Linexin Fullscreen Launcher" (https://store.kde.org/p/2356036) para el lanzador con todas las apps en una cuadrícula.
+Opcional: "macOS Dock" (https://store.kde.org/p/2376880) para el efecto lupa en el dock.
+La pantalla de carga usa el indicador giratorio del tema Breeze de KDE (GPL-2.0-or-later).

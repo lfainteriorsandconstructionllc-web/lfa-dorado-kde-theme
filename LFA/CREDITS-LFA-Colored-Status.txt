@@ -1,0 +1,1 @@
+Status icon geometry: KDE Breeze icon authors, licenses retained from system package. Color adaptation for local LFA theme. Original application artwork and names are preserved. Sources: KDE Breeze icons, https://invent.kde.org/frameworks/breeze-icons
