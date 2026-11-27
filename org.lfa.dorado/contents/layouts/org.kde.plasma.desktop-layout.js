@@ -33,7 +33,7 @@ var tasks = panel.addWidget("org.kde.plasma.icontasks")
 if (tasks) {
     tasks.currentConfigGroup = ["General"]
     var launchers = ["preferred://filemanager", "preferred://browser"]
-    var extra = ["org.kde.konsole.desktop", "org.kde.kate.desktop", "org.kde.discover.desktop", "systemsettings.desktop"]
+    var extra = ["lfa-ai-assistant.desktop", "org.kde.konsole.desktop", "org.kde.kate.desktop", "org.kde.discover.desktop", "systemsettings.desktop"]
     for (var i = 0; i < extra.length; i++) {
         if (applicationExists(extra[i])) {
             launchers.push("applications:" + extra[i])
