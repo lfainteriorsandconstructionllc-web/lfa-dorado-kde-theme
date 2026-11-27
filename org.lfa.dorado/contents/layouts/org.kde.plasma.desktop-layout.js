@@ -3,7 +3,7 @@
 
 var desktopsArray = desktopsForActivity(currentActivity())
 for (var j = 0; j < desktopsArray.length; j++) {
-    desktopsArray[j].wallpaperPlugin = "org.kde.image"
+    desktopsArray[j].wallpaperPlugin = "org.lfa.weatherlandscape"
 }
 
 var panel = new Panel
